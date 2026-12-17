@@ -2,4 +2,4 @@
 C++ practice exercises.
 
 ## Table of Contents
-- [Calculator Using Function Pointers](calculator-function-pointers.cpp)
+- [calculator_function_pointers.cpp](calculator_function_pointers.cpp)
